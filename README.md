@@ -76,7 +76,8 @@ int main(int argc, char *argv[]) {
 ~~~
 ## OUTPUT
 
-<img width="1240" height="1269" alt="730502396-1c4a1597-4ac2-478f-8bcc-2886be94f1f7" src="https://github.com/user-attachments/assets/04ecd5c9-7f0c-4b07-a194-78014a748f88" />
+<img width="1240" height="1269" alt="13a621df-2225-46dc-823e-192e4183690c" src="https://github.com/user-attachments/assets/e751df40-c62c-48d4-8ec6-f24f87039a55" />
+
 
 
 
@@ -155,11 +156,10 @@ int main(int argc, char *argv[]) {
 
 ## OUTPUT
 
-<img width="1920" height="923" alt="730504054-1390c894-0cd6-4043-958b-052ab666469b" src="https://github.com/user-attachments/assets/51dd209e-7073-4cf3-ac49-617e1a641cb7" />
-
-<img width="1920" height="923" alt="730504148-1e8db61f-86a8-4995-adb3-79de40feb854" src="https://github.com/user-attachments/assets/06cbbda1-0e53-4359-b142-91bc0b5bfcc8" />
+<img width="1809" height="869" alt="e18ff6ba-0d3e-48e0-a94c-06e8ffbf8e3f" src="https://github.com/user-attachments/assets/3166e623-b35b-403a-a79c-c18e9fc33a78" />
 
 
+<img width="1810" height="869" alt="a9d6418e-5761-4e9c-804a-0f13cc650eaa" src="https://github.com/user-attachments/assets/85cd8452-5e90-4f3d-a5bd-eec678afaeb3" />
 
 # RESULT:
 The programs are executed successfully.
